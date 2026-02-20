@@ -1,0 +1,81 @@
+/* per il titolo degli articoli sotto a "Novità" */
+.news-title {
+  min-height: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.bg-grey {
+  background-color: #323232;
+}
+
+.player-shadow {
+  background-color: #2c2c2e !important;
+  box-shadow: 0px -4px 15px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+.nav-bg {
+  background-color: #2e2e2e;
+}
+
+/* Per il componente episodi, mi server per mettere tutto in una sola riga e forzaer da mobile lo scroll */
+
+.episodio-card-wrapper {
+  width: calc(100% / 2.5);
+  min-width: 150px;
+}
+@media (min-width: 768px) {
+  .episodio-container-responsive {
+    overflow-x: hidden !important;
+    justify-content: space-between;
+  }
+  .episodio-card-wrapper {
+    width: calc(20% - 12px) !important;
+    min-width: auto !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .uscita-container-responsive {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: hidden !important;
+    justify-content: space-between;
+    gap: 20px !important;
+  }
+  .uscita-card-wrapper {
+    width: calc(20% - 16px) !important;
+    max-width: none !important;
+  }
+}
+
+.uscita-container-responsive {
+  display: flex !important;
+  gap: 1rem;
+  padding-bottom: 1rem;
+}
+
+.uscita-card-wrapper {
+  flex-shrink: 0;
+  width: 160px;
+}
+
+@media (min-width: 768px) {
+  .uscita-container-responsive {
+    overflow-x: hidden !important;
+    justify-content: space-between;
+    gap: 20px !important;
+    flex-wrap: nowrap !important;
+  }
+
+  .uscita-card-wrapper {
+    width: calc(20% - 16px) !important;
+    max-width: none !important;
+    flex-shrink: 1 !important;
+  }
+}
+
+.episodio-container-responsive {
+  display: flex !important;
+  gap: 1rem;
+}
